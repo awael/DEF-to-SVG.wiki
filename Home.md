@@ -5,7 +5,7 @@ Welcome to the DEF-to-SVG wiki!
 * [PyQt5](https://pypi.org/project/PyQt5/) to create the pan and zoom gui
 
 **Classes (all related to the pan and zoom gui):**
-* `PhotoViewer()`\n
+* `PhotoViewer()`'\n'
 **Attributes:**
 * `hasPhoto()`
 checks for photo
