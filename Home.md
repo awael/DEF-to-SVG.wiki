@@ -5,8 +5,7 @@ Welcome to the DEF-to-SVG wiki!
 * [PyQt5](https://pypi.org/project/PyQt5/) to create the pan and zoom gui
 
 **Classes (all related to the pan and zoom gui):**
-* `PhotoViewer()`'\n'
-**Attributes:**
+* `PhotoViewer()` **Attributes:**
 * `hasPhoto()`
 checks for photo
 * `fitInView()`
@@ -21,15 +20,18 @@ toggles drag mode, called at mouse click.
 checks for mousel click.
 
 * `Window()`
-defines the viewer and buttons.
-**Attributes:**
+defines the viewer and buttons. **Attributes:**
 * `loadImage()`
 loads svg into the window.
 * `photoClicked()`
 Checks for mouse click for panning. 
 
-
-
+* Program takes def and lef file paths, parses and stores data.
+* def file components, nets and pins are drawn in SVG format according to LEF file specifications.
+* Saves SVG in program directory
+* Using PyQt5, view window is created, loading the SVG into the viewer.
+* User can view, pan and zoom.
+* Optionally, user could highlight clock tree.
 
 
 
